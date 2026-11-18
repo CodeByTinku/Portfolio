@@ -74,21 +74,21 @@ const Projects = () => {
       live: 'https://anime-explorer-chi.vercel.app/',
     },
     {
-      title: 'Dropshipping-Profit-Calculator',
-      icon: 'fa-solid fa-coins text-6xl text-cyan-400',
-      bgGradient: 'from-cyan-500/20 to-blue-500/20',
-      titleColor: 'text-cyan-400',
-      description: 'A modern, responsive, and dynamic web application built with React to help dropshippers calculate and visualize their true Net Margins based on real-world variables like expected order count, delivery rates, and ad spends.',
-      techs: ['React', 'Chartjs', 'Tailwind Css', 'Framer-Motion', 'Hero-icon'],
-      github: 'https://github.com/CodeByTinku/Dropshipping-Profit-Calculator',
-      live: 'https://dropshipping-profit-calculator.vercel.app/',
+      title: 'CryptoLens',
+      icon: 'fa-brands fa-bitcoin text-6xl text-amber-400',
+      bgGradient: 'from-amber-500/20 to-orange-500/20',
+      titleColor: 'text-amber-400',
+      description: 'A real-time cryptocurrency analytics dashboard featuring interactive TradingView charts (Area & Candlestick), live market tickers, Fear & Greed sentiment index, and market metrics powered by CoinGecko API.',
+      techs: ['React', 'Lightweight Charts', 'CoinGecko API', 'Tailwind'],
+      github: 'https://github.com/CodeByTinku/Crypto_Vault',
+      live: 'https://crypto-vault-five-bice.vercel.app/',
     },
   ];
 
   return (
     <section id="projects" className="py-20 bg-gray-50 dark:bg-gray-800/50 transition-colors duration-300">
       <div className="container mx-auto px-4">
-        <motion.h2 
+        <motion.h2
           className="text-4xl md:text-5xl font-bold text-center mb-12"
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -101,8 +101,8 @@ const Projects = () => {
         </motion.h2>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {projects.map((project, index) => (
-            <motion.div 
-              key={index} 
+            <motion.div
+              key={index}
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
